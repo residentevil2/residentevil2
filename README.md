@@ -1,7 +1,6 @@
 <p align="center"><img src="YOU WILL WATCH AKIRA NOW.gif"></p>
 <div align="center">
- <a href="[https://www.last.fm/user/ctrll000](https://www.last.fm/user/ctrll000)">
-    <img src="[https://lastfm-widget-api.vercel.app/api?user=ctrll000&limit=3](https://lastfm-widget-api.vercel.app/api?user=YOUR_LASTFM_USERNAME&limit=3)" alt="Last.fm Recently Played" />
+<a  href="https://www.last.fm/user/ctrll000"><img src="https://lastfm-recently-played.vercel.app/api?user=ctrll000&footer_style=none&count=1&width=300&loved=true&header_style=none&bg_color=6f6b9660">
   </a>
 </div>
   
